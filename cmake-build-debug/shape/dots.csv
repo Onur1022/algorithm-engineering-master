@@ -1,0 +1,10 @@
+type, x1, y1, x2/r, y2/non
+point, 25, 25
+point, 50, 25
+point, 75, 25
+point, 25, 50
+point, 50, 50
+point, 75, 50
+point, 25, 75
+point, 50, 75
+point, 75, 75
